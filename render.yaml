@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: mwalimu-protais-online-examination
+    runtime: node
+    plan: free
+    buildCommand: npm install --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: TEACHER_PASSCODE
+        value: PROTAIS2026
+      - key: SESSION_SECRET
+        generateValue: true

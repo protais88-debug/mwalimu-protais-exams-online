@@ -1,0 +1,6 @@
+{
+  "name": "Mwalimu Protais Online Examination System",
+  "description": "Mwalimu Protais Online Examination System: Urubuga rw'ibizamini kuri interineti. Abanyeshuri binjira nta konti basabwa bakoresheje Exam Code.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
